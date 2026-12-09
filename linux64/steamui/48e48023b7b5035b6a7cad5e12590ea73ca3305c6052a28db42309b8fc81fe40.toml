@@ -6,9 +6,9 @@ module_sha256 = "48e48023b7b5035b6a7cad5e12590ea73ca3305c6052a28db42309b8fc81fe4
 module_size = 44424528
 gnu_build_id = "a29b8466e72f386c535cf96e697b8cc40956e968"
 steam_version = 1794536281
-consumer_commit = "7725a93ec008c5d461b69cc0d36c8d8b857472c9"
+consumer_commit = "e2b4dbdb008abf71b4f8b8dea885ef3f0a248ea1"
 minimum_consumer_schema = 1
-revision = 2
+revision = 3
 source = "deterministic"
 
 [[locators]]
