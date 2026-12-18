@@ -8,7 +8,7 @@ gnu_build_id = "59231c0966e57d25c829dcabf89450fca53f9b37"
 steam_version = 1797451042
 consumer_commit = "e2b4dbdb008abf71b4f8b8dea885ef3f0a248ea1"
 minimum_consumer_schema = 1
-revision = 1
+revision = 2
 source = "model-validated"
 
 [[locators]]
@@ -19,6 +19,28 @@ match_rva = 18300512
 signature = "41 57 41 56 41 55 41 54 49 89 FC 55 89 F5 53 48 83 EC 18 48 8B 05 ? ? ? ? 64 48 8B 1C 25 28 00 00 00 48 89 5C 24 08 89 D3"
 follow_mode = "None"
 resolver = "signature"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
+symbol = "Patterns::CAppInfoCache::ShaReference"
+name = "CAppInfoCache::ShaReference"
+target_rva = 27488069
+signature = "48 39 70 ? 75 ? 48 8B 7A 08 48 39 78 ? 75 ? 8B 7A 10 39 78 ?"
+follow_mode = "None"
+resolver = "model-validated"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
+symbol = "Patterns::CAppInfoCache::SkipFlagReference"
+name = "CAppInfoCache::SkipFlagReference"
+target_rva = 27488093
+signature = "0F B6 40 ? 48 83 C3 01 20 44 24 ? 39 5D ?"
+follow_mode = "None"
+resolver = "model-validated"
 required = false
 match_count = 1
 target_count = 1
@@ -215,6 +237,17 @@ match_count = 1
 target_count = 1
 
 [[locators]]
+symbol = "Patterns::CUser::NotifyLicensesUpdated"
+name = "CUser::NotifyLicensesUpdated"
+target_rva = 27441920
+signature = "41 57 41 56 41 55 41 54 55 53 48 81 EC ? ? 00 00 44 8B 8F ? ? 00 00 48 89 7C 24 28 64 48 8B 04 25 28 00 00 00 48 89 84 24 ? ? 00 00 31 C0 45 85 C9 0F 8E"
+follow_mode = "None"
+resolver = "model-validated"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
 symbol = "Patterns::CUser::PostCallback"
 name = "CUser::PostCallback"
 target_rva = 18577600
@@ -250,6 +283,17 @@ match_count = 1
 target_count = 1
 
 [[locators]]
+symbol = "Patterns::CUser::SpawnGameId"
+name = "CUser::SpawnGameId"
+target_rva = 27672256
+signature = "31 C0 41 80 78"
+follow_mode = "PrologueUpwards"
+resolver = "model-validated"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
 symbol = "Patterns::CUser::UpdateAppOwnershipTicket"
 name = "CUser::UpdateAppOwnershipTicket"
 target_rva = 27531168
@@ -258,6 +302,17 @@ signature = "41 89 CD 83 FD"
 follow_mode = "PrologueUpwards"
 resolver = "signature"
 required = true
+match_count = 1
+target_count = 1
+
+[[locators]]
+symbol = "Patterns::CUserAppManager::BuildDepotDependency"
+name = "CUserAppManager::BuildDepotDependency"
+target_rva = 18451008
+signature = "4D 85 FF 88 44 24"
+follow_mode = "PrologueUpwards"
+resolver = "model-validated"
+required = false
 match_count = 1
 target_count = 1
 
