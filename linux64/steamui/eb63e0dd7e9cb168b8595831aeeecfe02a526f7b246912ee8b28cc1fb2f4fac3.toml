@@ -1,0 +1,36 @@
+schema = 1
+platform = "linux64"
+component = "steamui"
+module_name = "steamui.so"
+module_sha256 = "eb63e0dd7e9cb168b8595831aeeecfe02a526f7b246912ee8b28cc1fb2f4fac3"
+module_size = 47740432
+gnu_build_id = "649409cc069f57feac08712cb9607a0c16d7a4d3"
+steam_version = 1797451042
+consumer_commit = "e2b4dbdb008abf71b4f8b8dea885ef3f0a248ea1"
+minimum_consumer_schema = 1
+revision = 1
+source = "model-validated"
+
+[[locators]]
+symbol = "Patterns::SteamUI::AppControllerRunFrame"
+name = "CSteamUIAppController::RunFrame"
+target_rva = 28210688
+match_rva = 28210688
+signature = "41 57 41 56 41 55 41 54 55 53 48 83 EC 38 64 48 8B 1C 25 28 00 00 00 48 89 5C 24 28 48 89 FB E8 ? ? ? ? 66 0F EF C9 66 0F EF D2 F2 0F 5A C0 F3 0F 5A D0 F3 0F 5A 8B ? ? 00 00"
+follow_mode = "None"
+resolver = "signature"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
+symbol = "Patterns::SteamUI::GetAppByID"
+name = "CSteamUIAppController::GetAppByID"
+target_rva = 28086656
+match_rva = 28086656
+signature = "41 57 41 56 49 89 FE 41 55 41 54 55 53 48 83 EC 38 89 74 24 0C 89 54 24 08 64 48 8B 04 25 28 00 00 00 48 89 44 24 28 48 8B 05 ? ? ? ? 8B 00 85 C0 0F 85 ? ? ? ? 48 C7 44 24 10 00 00 00 00 85 F6 89 F5"
+follow_mode = "None"
+resolver = "signature"
+required = false
+match_count = 1
+target_count = 1
