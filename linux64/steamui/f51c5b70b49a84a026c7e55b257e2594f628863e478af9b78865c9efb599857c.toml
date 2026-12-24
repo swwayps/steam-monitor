@@ -1,0 +1,60 @@
+schema = 1
+platform = "linux64"
+component = "steamui"
+module_name = "steamui.so"
+module_sha256 = "f51c5b70b49a84a026c7e55b257e2594f628863e478af9b78865c9efb599857c"
+module_size = 47738576
+gnu_build_id = "9ca1e765550ce12feb20f3b0f0b7e111c5f0a6a3"
+steam_version = 1798075442
+consumer_commit = "dc7db7f570d684ac27b4e828fbe5a97f3a9e70d7"
+minimum_consumer_schema = 1
+revision = 1
+source = "deterministic"
+
+[[locators]]
+symbol = "Patterns::SteamUI::AppControllerRunFrame"
+name = "CSteamUIAppController::RunFrame"
+target_rva = 28208832
+match_rva = 28208832
+signature = "41 57 41 56 41 55 41 54 55 53 48 83 EC 38 64 48 8B 1C 25 28 00 00 00 48 89 5C 24 28 48 89 FB E8 ? ? ? ? 66 0F EF C9 66 0F EF D2 F2 0F 5A C0 F3 0F 5A D0 F3 0F 5A 8B ? ? 00 00"
+follow_mode = "None"
+resolver = "signature"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
+symbol = "Patterns::SteamUI::GetAppByID"
+name = "CSteamUIAppController::GetAppByID"
+target_rva = 28084800
+match_rva = 28084800
+signature = "41 57 41 56 49 89 FE 41 55 41 54 55 53 48 83 EC 38 89 74 24 0C 89 54 24 08 64 48 8B 04 25 28 00 00 00 48 89 44 24 28 48 8B 05 ? ? ? ? 8B 00 85 C0 0F 85 ? ? ? ? 48 C7 44 24 10 00 00 00 00 85 F6 89 F5"
+follow_mode = "None"
+resolver = "signature"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
+symbol = "Patterns::SteamUI::MarkAppChange"
+name = "CUpdateManager::MarkAppChange"
+target_rva = 29567744
+match_rva = 28172272
+signature = "E8 ? ? ? ? 8B 44 24 64 48 83 C3 01 39 D8 0F 8E ? ? ? ? 48 8B 54 24 70 48 89 DD 48 C1 E5 07"
+follow_mode = "Relative"
+resolver = "signature"
+required = false
+match_count = 1
+target_count = 1
+
+[[locators]]
+symbol = "Patterns::SteamUI::OwnershipFlagsReference"
+name = "CSteamApp::OwnershipFlagsReference"
+target_rva = 28126065
+match_rva = 28126065
+signature = "41 8B 56 1C 48 ? ? ? ? ? FF ? ? ? ? ? ? ? ? ? ? ? ? ?"
+follow_mode = "None"
+resolver = "signature"
+required = false
+match_count = 1
+target_count = 1
